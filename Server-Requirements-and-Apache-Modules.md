@@ -31,7 +31,7 @@ If **SimpleXML** is not in the list, you need to [install it](http://www.php.net
 
 ## Important but not Absolutely Required Modules
 
-* [ZipArchive](http://www.php.net/manual/en/zip.installation.php) - For making zip backups of your website. If you do not have this installed, GetSimple Extended will try to use the [zlib library](http://php.net/manual/en/book.zlib.php) to create .tar.gz files instead of .zip.
-* [Apache mod_rewrite](http://httpd.apache.org/docs/current/mod/mod_rewrite.html) - This is only needed if you want to use **FancyURLs** (set within the control panel's "Settings" page). aka **rewrite_module**.
-* [Curl](http://www.php.net/manual/en/curl.setup.php) - Curl is needed to connect to our API to check for GetSimple Extended updates. 
+* [Apache mod_rewrite](http://httpd.apache.org/docs/current/mod/mod_rewrite.html) - This is only needed if you want to use **FancyURLs** (set within the administration panel's "Settings" page). aka **rewrite_module**.
+* [ZipArchive](http://www.php.net/manual/en/zip.installation.php) - For making zip backups of your website. If you do not have this installed, **GetSimple Extended CMS** will try to use the [zlib library](http://php.net/manual/en/book.zlib.php) to create .tar.gz files instead of .zip.
+* [Curl](http://www.php.net/manual/en/curl.setup.php) - Curl is needed to connect to our API to check for **GetSimple Extended CMS** updates. 
 * [GD Library](http://www.php.net/manual/en/image.installation.php) - This module is needed in order to create thumbnails on uploaded images.
