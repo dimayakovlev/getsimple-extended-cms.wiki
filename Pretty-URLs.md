@@ -4,9 +4,9 @@ You also have the ability to edit the structure of the URLs by setting a **Custo
 
 # Custom Permalink Structure
 
-Create custom permalinks via the "Settings" page in your **GetSimple Extended CMS** installation. Permalinks help define the URL structure of your site. If you put a value in the **Custom Permalink Structure** input box, your *FancyURLs* setting may be overridden by the string you put in.
+Create custom permalinks via the "Settings" page in your **GetSimple Extended CMS** installation. Permalinks help define the URL structure of your site. If you put a value in the **Custom Permalink Structure** input box, your *Pretty URLs* setting may be overridden by the string you put in.
 
-The defaults URL structures for *FancyURLs*:
+The defaults URL structures for *Pretty URLs*:
 
 - **ON** is `%parent%/%slug%/`
 - **OFF** is `index.php?id=%slug%`
