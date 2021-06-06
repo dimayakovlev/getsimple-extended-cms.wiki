@@ -1,0 +1,1 @@
+What are **Components** in the **GetSimple Extended CMS**?
