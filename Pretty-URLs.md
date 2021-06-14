@@ -21,7 +21,7 @@ You are not limited to the default structure. Use these tags to build your **Cus
 - `%lang%` - *language code* of the page content language,
 - `%year%` - *year* when page was created, four digits;
 - `%month%` - *month* when page was created, two digits with leading zeros;
-- `date` - *date* when page was created, two digits with leading zeros.
+- `%date%` - *date* when page was created, two digits with leading zeros.
 
 You don't need include domain or beginning slash in **Custom Permalink Structure**.
 
