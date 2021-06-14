@@ -25,6 +25,8 @@ You are not limited to the default structure. Use these tags to build your **Cus
 
 You don't need include domain or beginning slash in **Custom Permalink Structure**.
 
+## Per Page Custom Permalink Structure
+
 After you set **Custom Permalink Structure** on "Settings" page, all pages will have URLs followed that structure. If you want some pages with different permalinks, you can define **Custom Permalink Structure** for these pages individually in page editor.
 
 By default `index` page has **Custom Permalink Structure** defined as `/`. Don't change it if you don't know why you need to change it.
