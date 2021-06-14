@@ -8,21 +8,34 @@ Create custom permalinks via the "Settings" page in your **GetSimple Extended CM
 
 The defaults URL structures for **Pretty URLs**:
 
-- **ON** is `%parent%/%slug%/`
-- **OFF** is `index.php?id=%slug%`
+- **on** is `%parent%/%slug%/`
+- **off** is `index.php?id=%slug%`
 
 ## Syntax
 
-Tags to build your custom permalink are:
+You are not limited to the default structure. Use these tags to build your **Custom Permalink Structure**:
 
 - `%slug%` - *slug* of the page;
 - `%parent%` - *direct parent* of the page;
 - `%parents%` - *all parents* of the page;
-- `%lang%` - *language code* of the page.
+- `%lang%` - *language code* of the page content language,
+- `%year%` - *year* when page was created, four digits;
+- `%month%` - *month* when page was created, two digits with leading zeros;
+- `date` - *date* when page was created, two digits with leading zeros.
 
-You don't need use domain or beginning slash in custom permalink string.
+You don't need include domain or beginning slash in **Custom Permalink Structure**.
+
+After you set **Custom Permalink Structure** on "Settings" page, all pages will have URLs followed that structure. If you want some pages with different permalinks, you can define **Custom Permalink Structure** for these pages individually in page editor.
+
+By default `index` page has **Custom Permalink Structure** defined as `/`. Don't change it if you don't know why you need to change it.
 
 ## Examples
+
+### Create structured URLs for posts in blog
+
+```
+%parent%/%year%/%month%/%date%/%slug%/
+```
 
 ### Replace `subdirectory` with your own virtual directory (this folder does not need to exist)
 
