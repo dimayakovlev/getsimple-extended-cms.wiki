@@ -15,10 +15,10 @@ The defaults URL structures for **Pretty URLs**:
 
 Tags to build your custom permalink are:
 
-- %slug% - *slug* of the page;
-- `%parent%` - direct parent of the page;
-- `%parents%` - all parents of the page;
-- `%lang%` - language code of the page.
+- `%slug%` - *slug* of the page;
+- `%parent%` - *direct parent* of the page;
+- `%parents%` - *all parents* of the page;
+- `%lang%` - *language code* of the page.
 
 You don't need use domain or beginning slash in custom permalink string.
 
